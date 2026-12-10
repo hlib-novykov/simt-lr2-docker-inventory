@@ -1,0 +1,7 @@
+﻿check,result
+networks,"{""lr2_lab1-net"": [""lr2-proxy-1"", ""lr2-app-1"", ""lr2-db-1""]}"
+publishing,відповідає вимогам
+CLI/API,MATCH
+"HTTP 1 (status, ms, visits)","(200, 6.94, 63)"
+"HTTP 2 (status, ms, visits)","(200, 6.98, 64)"
+proxy-app-db,PASS

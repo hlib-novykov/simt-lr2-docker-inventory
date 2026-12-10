@@ -1,0 +1,4 @@
+# Temporary override for testing the missing proxy publication.
+services:
+  proxy:
+    ports: !reset []

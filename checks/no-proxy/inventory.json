@@ -1,0 +1,75 @@
+{
+  "host": "DESKTOP-NF94FIJ",
+  "project": "lr2",
+  "time": "2026-12-10T11:08:23.866+00:00",
+  "cli": {
+    "3203af0e02d7b053f8548a9d7e5e6ef74e9eaba2f881b2b19ffbb26507221947": {
+      "name": "lr2-proxy-1",
+      "service": "proxy",
+      "image": "lr2-proxy:1.0",
+      "state": "running",
+      "started": "2026-12-10T11:08:20.793990107Z",
+      "networks": {
+        "lr2_lab1-net": "172.18.0.4"
+      },
+      "ports": []
+    },
+    "6cef68e444b22cfa00cbdc6cd34f6410ae5317132c32c770e052a4a96b57e41b": {
+      "name": "lr2-app-1",
+      "service": "app",
+      "image": "lab1-app:1.0",
+      "state": "running",
+      "started": "2026-12-10T11:03:29.545123007Z",
+      "networks": {
+        "lr2_lab1-net": "172.18.0.3"
+      },
+      "ports": []
+    },
+    "42af26176eef6f61ab0a9a25e6f21c36d266691722f9f111c65c11c7f6805fdf": {
+      "name": "lr2-db-1",
+      "service": "db",
+      "image": "redis:7-alpine",
+      "state": "running",
+      "started": "2026-12-10T11:07:36.766655205Z",
+      "networks": {
+        "lr2_lab1-net": "172.18.0.2"
+      },
+      "ports": []
+    }
+  },
+  "api": {
+    "3203af0e02d7b053f8548a9d7e5e6ef74e9eaba2f881b2b19ffbb26507221947": {
+      "name": "lr2-proxy-1",
+      "service": "proxy",
+      "image": "lr2-proxy:1.0",
+      "state": "running",
+      "started": "2026-12-10T11:08:20.793990107Z",
+      "ports": [],
+      "networks": {
+        "lr2_lab1-net": "172.18.0.4"
+      }
+    },
+    "6cef68e444b22cfa00cbdc6cd34f6410ae5317132c32c770e052a4a96b57e41b": {
+      "name": "lr2-app-1",
+      "service": "app",
+      "image": "lab1-app:1.0",
+      "state": "running",
+      "started": "2026-12-10T11:03:29.545123007Z",
+      "ports": [],
+      "networks": {
+        "lr2_lab1-net": "172.18.0.3"
+      }
+    },
+    "42af26176eef6f61ab0a9a25e6f21c36d266691722f9f111c65c11c7f6805fdf": {
+      "name": "lr2-db-1",
+      "service": "db",
+      "image": "redis:7-alpine",
+      "state": "running",
+      "started": "2026-12-10T11:07:36.766655205Z",
+      "ports": [],
+      "networks": {
+        "lr2_lab1-net": "172.18.0.2"
+      }
+    }
+  }
+}

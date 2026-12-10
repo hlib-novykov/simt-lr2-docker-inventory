@@ -1,0 +1,24 @@
+﻿services:
+  db:
+    image: redis:7-alpine
+    networks: [lab1-net]
+
+  app:
+    build: ./app
+    image: lab1-app:1.0
+    networks: [lab1-net]
+    depends_on: [db]
+
+  proxy:
+    build:
+      context: .
+      dockerfile: Dockerfile.proxy
+    image: lr2-proxy:1.0
+    ports:
+      - "127.0.0.1:18082:80"            # публікується лише проксі
+    networks: [lab1-net]
+    depends_on: [app]
+
+networks:
+  lab1-net:
+    driver: bridge

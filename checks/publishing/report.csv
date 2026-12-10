@@ -1,0 +1,7 @@
+﻿check,result
+networks,"{""lr2_lab1-net"": [""lr2-publish-test"", ""lr2-proxy-1"", ""lr2-app-1"", ""lr2-db-1""]}"
+publishing,"lr2-publish-test: заборонена публікація портів [['6379/tcp', '127.0.0.1', 32770]]"
+CLI/API,MATCH
+"HTTP 1 (status, ms, visits)","(200, 6.71, 60)"
+"HTTP 2 (status, ms, visits)","(200, 4.84, 61)"
+proxy-app-db,PASS

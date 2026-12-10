@@ -1,0 +1,87 @@
+{
+  "host": "DESKTOP-NF94FIJ",
+  "project": "lr2",
+  "time": "2026-12-10T11:08:30.367+00:00",
+  "cli": {
+    "384defd585c2253ffce1bea954dfd1090e87e6e0a3fb50c03058c73d55c0a8e4": {
+      "name": "lr2-proxy-1",
+      "service": "proxy",
+      "image": "lr2-proxy:1.0",
+      "state": "running",
+      "started": "2026-12-10T11:08:26.245399138Z",
+      "networks": {
+        "lr2_lab1-net": "172.18.0.4"
+      },
+      "ports": [
+        [
+          "80/tcp",
+          "127.0.0.1",
+          18082
+        ]
+      ]
+    },
+    "6cef68e444b22cfa00cbdc6cd34f6410ae5317132c32c770e052a4a96b57e41b": {
+      "name": "lr2-app-1",
+      "service": "app",
+      "image": "lab1-app:1.0",
+      "state": "running",
+      "started": "2026-12-10T11:03:29.545123007Z",
+      "networks": {
+        "lr2_lab1-net": "172.18.0.3"
+      },
+      "ports": []
+    },
+    "42af26176eef6f61ab0a9a25e6f21c36d266691722f9f111c65c11c7f6805fdf": {
+      "name": "lr2-db-1",
+      "service": "db",
+      "image": "redis:7-alpine",
+      "state": "running",
+      "started": "2026-12-10T11:07:36.766655205Z",
+      "networks": {
+        "lr2_lab1-net": "172.18.0.2"
+      },
+      "ports": []
+    }
+  },
+  "api": {
+    "384defd585c2253ffce1bea954dfd1090e87e6e0a3fb50c03058c73d55c0a8e4": {
+      "name": "lr2-proxy-1",
+      "service": "proxy",
+      "image": "lr2-proxy:1.0",
+      "state": "running",
+      "started": "2026-12-10T11:08:26.245399138Z",
+      "ports": [
+        [
+          "80/tcp",
+          "127.0.0.1",
+          18082
+        ]
+      ],
+      "networks": {
+        "lr2_lab1-net": "172.18.0.4"
+      }
+    },
+    "6cef68e444b22cfa00cbdc6cd34f6410ae5317132c32c770e052a4a96b57e41b": {
+      "name": "lr2-app-1",
+      "service": "app",
+      "image": "lab1-app:1.0",
+      "state": "running",
+      "started": "2026-12-10T11:03:29.545123007Z",
+      "ports": [],
+      "networks": {
+        "lr2_lab1-net": "172.18.0.3"
+      }
+    },
+    "42af26176eef6f61ab0a9a25e6f21c36d266691722f9f111c65c11c7f6805fdf": {
+      "name": "lr2-db-1",
+      "service": "db",
+      "image": "redis:7-alpine",
+      "state": "running",
+      "started": "2026-12-10T11:07:36.766655205Z",
+      "ports": [],
+      "networks": {
+        "lr2_lab1-net": "172.18.0.2"
+      }
+    }
+  }
+}

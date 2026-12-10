@@ -1,0 +1,7 @@
+﻿check,result
+networks,"{""lr2_lab1-net"": [""lr2-proxy-1"", ""lr2-app-1"", ""lr2-db-1""]}"
+publishing,lr2-proxy-1: відсутня обов’язкова публікація порту для proxy
+CLI/API,MATCH
+"HTTP 1 (status, ms, visits)","('ConnectionError', 1.5, None)"
+"HTTP 2 (status, ms, visits)","('ConnectionError', 0.96, None)"
+proxy-app-db,FAIL
